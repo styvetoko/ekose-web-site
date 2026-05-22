@@ -1,0 +1,558 @@
+{
+  "header": {
+    "home": "Accueil",
+    "teleconsultation": "Téléconsultation",
+    "emergency": "Urgences",
+    "appointments": "Rendez-vous",
+    "plans": "Plans & Tarifs",
+    "about": "À propos",
+    "services": "Services",
+    "blog": "Blog"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "pricing": "Plans & Tarifs",
+    "blog": "Blog",
+    "services_label": "Services",
+    "login": "Connexion",
+    "register": "Inscription",
+    "services": {
+      "teleconsultation": "Téléconsultation",
+      "appointments": "Rendez-vous",
+      "emergency": "Urgences",
+      "pharmacies": "Pharmacies"
+    }
+  },
+  "inscription": {
+    "titreHero": "Rejoignez Nous!",
+    "text": "Vous êtes médecin ou pharmacien et vous souhaitez rendre vos services plus accessibles à vos patients ?Rejoignez-nous dès maintenant !",
+    "prestataire1": "Medecins",
+    "doctorText": "Rejoignez notre plateforme et étendez votre portée ! Inscrivez-vous dès aujourd'hui pour offrir vos services à un plus grand nombre de patients, simplifier vos consultations, et gérer vos rendez-vous en toute simplicité. Transformez votre pratique avec la téléconsultation et connectez-vous avec vos patients où qu'ils soient.",
+    "pharmacieText": "Donnez une nouvelle dimension à vos services ! Inscrivez-vous sur notre plateforme pour permettre à vos clients de commander leurs médicaments en ligne et de se faire livrer rapidement. Rejoignez-nous dès aujourd'hui pour rendre votre pharmacie plus accessible, simplifier la gestion des prescriptions, et offrir une expérience pratique et moderne à vos patients.",
+    "bouton": "Inscription"
+  },
+  "carossel": {
+    "titreHero": "Voici ce que les gens disent de nous",
+    "temoins1": "❝ Prendre rendez-vous avec mon médecin via Ekose RX est un jeu d'enfant. Plus besoin d'appeler ou de me déplacer pour m'assurer d'un créneau. Un vrai service moderne",
+    "temoins2": "❝ Ekose RX a révolutionné ma pratique. La gestion des rendez-vous est plus simple, et la téléconsultation me permet de mieux suivre mes patients, où qu'ils soient.",
+    "temoins3": "❝ Quand j'ai eu besoin d'une ambulance en urgence, Ekose RX a été une vraie bénédiction. Le service était rapide et efficace.",
+    "temoins4": "❝ C'est incroyable de pouvoir accéder à des médecins compétents depuis mon téléphone. Ekose RX m'a beaucoup aidé.",
+    "temoins5": "❝ Grâce à Ekose RX, j'ai pu consulter un médecin rapidement sans quitter ma maison. C'est simple, pratique, et rassurant !",
+    "temoins6": "❝ L'intégration des ordonnances dans l'application est géniale. Je peux facilement consulter mes prescriptions et les envoyer à ma pharmacie sans aucun problème."
+  },
+  "HomePage": {
+    "hero": {
+      "titreHero": "Bienvenue sur Ekose RX",
+      "paraph": "Gérez tout votre parcours de santé depuis une seule application.",
+      "btnDownload": "Télécharger l'application",
+      "btnDownloadAria": "Télécharger l'application Ekose RX",
+      "btnDiscover": "Découvrir la plateforme",
+      "btnDiscoverAria": "Découvrir la plateforme Ekose RX",
+      "recherche": "Vous recherchez:",
+      "medecin": "Un Médecin ",
+      "consultation": "Une Consultation ",
+      "ambulance": "Une Ambulance ",
+      "pharmacie": "Une Pharmacie",
+      "securite": "Sécurité ",
+      "textSecure": "Vos informations sont protégées par des technologies de sécurité de pointe",
+      "service": "24/7 Service",
+      "serviceText": "Nous sommes disponibles quand vous le souhaitez "
+    },
+    "testimonials": {
+      "title": "Ils nous font confiance"
+    },
+    "meta": {
+      "title": "Bienvenue sur Ekose RX",
+      "description": "Gérez tout votre parcours de santé depuis une seule application."
+    },
+    "titleConsultVisio": {
+      "En": "En ",
+      "Visio": "visio ",
+      "Ou": "ou en ",
+      "Pres": "presentiel, ",
+      "Faistoi": "fais toi consulter par ",
+      "specialiste": "des spécialistes "
+    },
+    "textConsultVisio": {
+      "Aveclappl": "Avec l'application ",
+      "Ekose": "Ekose RX ",
+      "texte": "vous pouvez consulter un médecin depuis le confort de votre maison, grâce à une simple connexion internet et obtenir un accès immédiat aux soins où que vous soyez. Vous pouvez également prendre rendez-vous, choisir l'horaire qui vous convient, et rencontrer un spécialiste pour une consultation physique. "
+    },
+    "titreSecurite": "Votre Sécurité Avant Tout",
+    "textSecurite": "La protection de vos données est notre priorité. Nous utilisons des technologies de sécurité avancées pour garantir que toutes vos informations médicales et personnelles sont strictement confidentielles et protégées.",
+    "trouverPharmacie": "Trouvez des pharmacies près de chez vous",
+    "trouverPharmacieTexte": "Recherchez facilement les pharmacies à proximité grâce à notre application.",
+    "commanderAmbulance": "Commandez une ambulance",
+    "commanderAmbulanceTexte": "Commandez une ambulance en toute urgence.",
+    "decouvrerVideo": "Découvrez des vidéos de conseils santé",
+    "decouvrerVideoTexte": "Nous partageons régulièrement des conseils de santé pour aider nos patients à adopter de bonnes habitudes et à rester en forme..",
+    "cliquerIciPour": "Cliquez ci dessous pour télécharger ",
+    "section2": {
+      "titre": "Découvrez nos spécialités",
+      "paraph1": "Nous offrons une large gamme de services pour répondre à vos besoins.",
+      "paraph2": " +100. 000 personnens utilisent déjà l'application Ekose RX dans le monde",
+      "Pédiatrie": "Pédiatrie",
+      "Cardiologie": "Cardiologie",
+      "Physchiatrie": "Physchiatrie",
+      "Urologie": "Urologie",
+      "Ophtalmologie": "Ophtalmologie",
+      "Gastro-entérologie": "Gastro-entérologie",
+      "Et plus": "Et plus"
+    },
+    "joinCommunity": {
+      "title": "Rejoignez notre communauté",
+      "description": "Partagez vos expériences et connectez-vous avec d'autres utilisateurs pour améliorer votre santé.",
+      "button": "Rejoindre maintenant",
+      "learnMore": "En savoir plus"
+    }
+  },
+  "footer": {
+    "liensUtiles": "Liens Utiles",
+    "teleconsultation": "Téléconsultation",
+    "plans": "Plans & Tarifs",
+    "blog": "Blog",
+    "pharmacies": "Pharmacies",
+    "urgences": "Urgences",
+    "about": "À propos",
+    "contact": "Contact",
+    "letterTitle": "Abonnez-vous à notre newsletter",
+    "letterPara": "Recevez les meilleurs conseils santé, les dernières nouveautés et des offres exclusives directement dans votre boîte mail.",
+    "mail": "Entrez votre adresse mail",
+    "souscrire": "Souscrire",
+    "description": "Ekose RX simplifie la santé connectée au Cameroun. Téléconsultation, prise de rendez-vous, pharmacie et urgences, tout en un seul endroit.",
+    "copyright": "Tous droits réservés | Développé par INTERACT"
+  },
+  "pharmacies": {
+    "title": "Trouvez la pharmacie idéale",
+    "description": "Accédez à une sélection premium de pharmacies, services et conseils santé, partout et à tout moment.",
+    "cta": "Trouver une pharmacie près de moi",
+    "heroImgAlt": "Illustration pharmacie premium",
+    "availableImgAlt": "Localisation des pharmacies disponibles",
+    "availableTitle": "Pharmacies disponibles près de vous",
+    "availableDesc": "Consultez la liste des pharmacies ouvertes, localisez-les sur la carte et bénéficiez d'un accès rapide à leurs services : horaires, contact, livraison, conseils santé.",
+    "availableBadge": "Mise à jour en temps réel",
+    "howTitle": "Comment ça marche ?",
+    "step1": "Recherche et géolocalisation",
+    "step1Desc": "Trouvez rapidement les pharmacies ouvertes autour de vous grâce à la géolocalisation et à la carte interactive.",
+    "step2": "Consultation des services",
+    "step2Desc": "Accédez aux horaires, contacts, services proposés, disponibilité des médicaments et options de livraison.",
+    "step3": "Commande et livraison",
+    "step3Desc": "Commandez vos médicaments ou produits de santé en ligne, choisissez la livraison à domicile ou le retrait en pharmacie.",
+    "step4": "Accompagnement personnalisé",
+    "step4Desc": "Bénéficiez de conseils santé, d'un suivi digitalisé et d'un accompagnement par des pharmaciens experts.",
+    "step5": "Sécurité et confidentialité",
+    "step5Desc": "Toutes vos données et transactions sont protégées, respect du secret médical garanti.",
+    "badge1": "Géolocalisation",
+    "badge2": "Livraison express",
+    "badge3": "Conseils personnalisés",
+    "badge4": "Sécurité & confidentialité",
+    "mapImgAlt": "Carte interactive pharmacie",
+    "medsImgAlt": "Médicaments disponibles",
+    "storyTitle": "Votre santé, notre priorité",
+    "premium": "Sélection premium",
+    "premiumDesc": "Accès à des pharmacies partenaires certifiées, fiables et proches de vous.",
+    "open": "Disponibilité 24h/24",
+    "openDesc": "Trouvez une pharmacie ouverte à toute heure, même les jours fériés.",
+    "delivery": "Livraison express",
+    "deliveryDesc": "Recevez vos médicaments à domicile, en toute sécurité et confidentialité.",
+    "advice": "Conseils personnalisés",
+    "adviceDesc": "Dialogue direct avec des pharmaciens experts pour un accompagnement santé sur-mesure.",
+    "digital": "Suivi digitalisé",
+    "digitalDesc": "Historique de vos commandes, rappels de renouvellement, notifications et accès mobile.",
+    "security": "Sécurité & confidentialité",
+    "securityDesc": "Protection de vos données et respect du secret médical.",
+    "access": "Accessibilité",
+    "accessDesc": "Interface intuitive, adaptée à tous les profils et besoins spécifiques.",
+    "range": "Large gamme",
+    "rangeDesc": "Médicaments, parapharmacie, produits naturels, accessoires et conseils bien-être.",
+    "contact": "Contactez un pharmacien",
+    "pharmacistImgAlt": "Pharmacien expert",
+    "deliveryImgAlt": "Livraison pharmacie",
+    "localiseImgAlt": "Localisation pharmacie",
+    "hero": {
+      "title": "Trouvez les Pharmacies les Plus Proches de Vous",
+      "paraph": "En quelques secondes, repérez les pharmacies ouvertes à proximité, consultez leurs horaires et services, et obtenez l'itinéraire pour vous y rendre rapidement. Profitez d'un accès facilité aux soins de santé, où vous soyez et à toute heure."
+    },
+    "section2": {
+      "titre": "Fini le stress lors de l'achat de vos medicaments",
+      "paraph": "Ekose-RX vous met directement en relation avec les pharmacies pour faciliter l'acquisition de médicaments.",
+      "liste1": "Localisez les pharmacies à proximité de votre position",
+      "liste2": "Voir la disponibilité des pharmacies (de garde, horaires d'ouverture)",
+      "liste3": "Fiche de pharmacie détaillée, avec des informations et des options d'action (appeler, itinéraire)",
+      "liste4": "Vérifier la disponibilité des médicaments",
+      "telecharger": "Télécharger l'application maintenant",
+      "paraph2": "Trouvez facilement les pharmacies les plus proches grâce à notre système de géolocalisation intégré. L'application vous indique en temps réel les pharmacies ouvertes à proximité, leurs horaires, ainsi que les services disponibles. Simplifiez vos recherches et accédez rapidement aux médicaments dont vous avez besoin, où que vous soyez."
+    },
+    "comingSoon": "Bientôt disponible"
+  },
+  "rdv": {
+    "hero": {
+      "titreHero": "Réservez Votre Consultation EnQuelques Clics ! Simplifiez Votre Parcours De Soins Avec Ekose",
+      "paraph": "choisissez votre médecin, sélectionnez un créneau horaire confirmez votre rendez-vous, le tout depuis le confort de votre maison.",
+      "telecharger": "cliquez ci dessous pour télécharger "
+    },
+    "section2": {
+      "titre": "Comment prendre rendez-vous",
+      "paraph1": "Téléchargez l'application",
+      "paraph2": "Ouvrez l'application et inscrivez-vous",
+      "paraph3": "Recherchez un spécialiste près de vous",
+      "paraph4": "Effectuez une réservation"
+    },
+    "commentaires": {
+      "Fatima": "Je suis vraiment contente de cette application. Prendre rendez-vous avec mon médecin a été un jeu d'enfant, et tout était très bien organisé. Bravo à l'équipe !",
+      "Marie": "Une application révolutionnaire ! J'ai pu prendre rendez-vous avec mon médecin en quelques minutes. Tout était clair, et le jour J, aucune mauvaise surprise. Merci pour cette facilité !",
+      "Ahmed": "Avec cette application, fini les longues attentes au téléphone. J'ai trouvé un spécialiste en quelques clics et pris rendez-vous directement. Tout s'est bien déroulé, je recommande !",
+      "Chloe": "Un grand merci pour cette application ! J'ai pu trouver un médecin disponible près de chez moi en quelques minutes. Je suis très satisfaite du service",
+      "Julie": "L'application m'a permis de gérer mes rendez-vous médicaux sans stress. Tout était bien expliqué, et j'ai obtenu un créneau adapté à mon emploi du temps. Très satisfait !",
+      "Emilie": "Très pratique pour organiser mes consultations médicales. J'ai particulièrement apprécié les rappels avant le rendez-vous. Un vrai gain de temps et d'efficacité."
+    },
+    "section3": {
+      "titre": "Rencontrez Des Médecins Qualifiés Près De Chez Vous",
+      "paraph": "Accédez à un vaste réseau de médecins qualifiés et expérimentés, prêts à vous accompagner. Grâce à notre plateforme, trouvez rapidement et facilement le médecin idéal près de chez vous, pour des consultations adaptées à vos disponibilités et à vos préférences. Simplifiez votre accès aux soins et bénéficiez d'un soutien médical fiable, où que vous soyez."
+    },
+    "rendezvous": {
+      "title": "Mes rendez-vous médicaux",
+      "imageAlt": "Image de la page Rendez-vous",
+      "comingSoon": "Fonctionnalité de prise de rendez-vous bientôt disponible",
+      "description": "La possibilité de prendre rendez-vous directement via l'application sera bientôt active. Restez à l'écoute !",
+      "noAppointments": "Aucun rendez-vous à afficher pour le moment.",
+      "addPlaceholder": "Ajouter un nouveau rendez-vous...",
+      "addButton": "Ajouter Rendez-vous"
+    }
+  },
+  "UrgencesPage": {
+    "badge": "Service d'urgence 24/7",
+    "whyChoose": "Pourquoi choisir notre service d'urgence ?",
+    "downloadNow": "Téléchargez l'application maintenant :",
+    "consultationImmediate": {
+      "besoin": "Besoin d'aide ",
+      "immediat": "immédiate ?",
+      "nousSommes": "Nous sommes là pour vous !",
+      "texte": "Réservez une ambulance en quelques secondes grâce à Ekose. Accédez à une assistance rapide et sécurisée pour vous ou vos proches.",
+      "besoinAide": "Besoin d'aide ? Cliquez ici",
+      "fiabilite": "Fiabilité",
+      "rapidite": "Rapidité",
+      "securite": "Sécurité",
+      "telecharger": "Télécharger l'application "
+    },
+    "Cards": {
+      "Simplicite": "Simplicité de réservation",
+      "SimpliciteTexte": "Réservez une ambulance en quelques clics et laissez notre système géolocaliser votre position pour envoyer l'ambulance la plus proche.",
+      "Securite": "Suivi en Temps Réel",
+      "SecuriteTexte": "Suivez l'arrivée de l'ambulance sur une carte interactive en temps réel.",
+      "Intervention": "Intervention 24/7",
+      "InterventionTexte": "Notre plateforme est conçue pour être disponible à tout moment et pour tout le monde, quel que soit l'endroit."
+    },
+    "reservezUne": "Réservez une Ambulance à tout Moment, en TempsRéel",
+    "reservezUneTexte": "Besoin d'une ambulance en urgence ? Réservez la plus proche en quelques secondes grâce à Ekose. Accédez à une assistance rapide et sécurisée pour vous ou vos proches."
+  },
+  "about": {
+    "hero": {
+      "titre1": "NOUS PRENONS SOIN",
+      "titre2": "DE VOTRE SANTÉ",
+      "service": "Nous sommes à votre service 24h/24, 7j/7",
+      "paraph": "Ensemble, créons un avenir où la santé est à portée de clic !"
+    },
+    "history": {
+      "titre": "Notre Histoire",
+      "paraph": "D'une tragédie évitable à une révolution dans le domaine de la santé : la perte tragique d'un patient diabétique de 47 ans au Cameroun en raison de retards critiques et du manque de fournitures médicales essentielles. Malgré l'aggravation de son état, l'hôpital n'a pas pu fournir de l'insuline à action rapide à temps en raison de pénuries de stock et de problèmes de communication. Les inefficacités systémiques dans le système de santé se manifestent par des retards dans l'enregistrement et des dossiers médicaux égarés, le manque de médicaments essentiels comme l'insuline, un personnel hospitalier débordé et sous-doté, ainsi qu'une mauvaise coordination. Une tragédie qui n'est pas rare au Cameroun, et dans de nombreux pays à faibles ressources en Afrique francophone, où les patients souffrant de maladies chroniques sont régulièrement confrontés à ces obstacles. La mort évitable de ce patient est, tristement, une histoire partagée par beaucoup. « Inspirés par cette tragédie, nous avons su qu'il fallait agir. Ekose-Rx est passé d'un simple système de commande de pharmacie à un agrégateur de soins de santé complet."
+    },
+    "mission": {
+      "mission": "Notre mission",
+      "soins": "Fournir Des Soins Personnalisés",
+      "paraph": "En simplifiant le processus de recherche et d'accès aux soins, Ekose vise à améliorer l'expérience des patients et des professionnels de santé, à renforcer l'accès à des soins de qualité et à rationaliser l'ensemble du parcours de santé.",
+      "confort": "Depuis le confort de votre maison",
+      "rdv": "Sur rendez-vous",
+      "patient": "patients satisfaits"
+    },
+    "partners": {
+      "titre": "Des partenaires de qualité nous soutiennent ",
+      "paraph": "Ekose-RX est soutenu par des partenaires de qualité, engagés à améliorer l'accès et la qualité des soins grâce à des solutions de santé innovantes et accessibles."
+    },
+    "solutions": {
+      "titre": "Solutions Proposées",
+      "cards": [
+        {
+          "title": "Innovation technologique",
+          "description": "Nous utilisons les technologies les plus avancées pour offrir des solutions de santé intuitives et performantes à chaque patient et professionnel."
+        },
+        {
+          "title": "Téléconsultation collaborative",
+          "description": "Notre plateforme favorise le travail d'équipe entre professionnels de santé, pour des consultations à distance simples et efficaces."
+        },
+        {
+          "title": "Suivi automatisé & données intelligentes",
+          "description": "Bénéficiez d'un suivi santé en temps réel et d'une prise en charge personnalisée grâce à l'analyse intelligente des données."
+        },
+        {
+          "title": "Engagement & responsabilisation du patient",
+          "description": "Nous encourageons chaque patient à devenir acteur de sa santé, avec des outils interactifs et des récompenses pour les bonnes habitudes."
+        },
+        {
+          "title": "Dossiers médicaux & coordination des soins",
+          "description": "Des dossiers médicaux centralisés et sécurisés pour une coordination fluide et une accessibilité optimale entre tous les professionnels."
+        },
+        {
+          "title": "Sécurité & confidentialité",
+          "description": "Vos données personnelles et médicales sont protégées par des protocoles de sécurité avancés, garantissant une confidentialité totale."
+        }
+      ]
+    },
+    "contact": {
+      "paraph": "Laissez nous un message si vous avez des questions concernant l'application Ekose RX, un agent entrera en contact avez vous sous peu.",
+      "nom": "Votre nom",
+      "prenom": "Votre prénom ",
+      "email": "Votre adresse E-mail",
+      "message": "message",
+      "soumettre": "Soumettre",
+      "adressemail": "Adresse E-mail ",
+      "tel": "Telephone",
+      "Adresse": "Adresse"
+    },
+    "aboutPage": {
+      "badge": "Depuis 2022 - Innovation en Santé",
+      "ctaButton": "Découvrir notre équipe",
+      "brandStory": "L'histoire de la marque Ekose-Rx",
+      "subtitle": "Connecter l'Afrique à des soins de santé de qualité, une interaction à la fois.",
+      "stats": {
+        "patientsCount": "100K+",
+        "patients": "Patients",
+        "doctorsCount": "500+",
+        "doctors": "Médecins",
+        "consultationsCount": "50K+",
+        "consultations": "Consultations",
+        "satisfactionCount": "98%",
+        "satisfaction": "Satisfaction"
+      },
+      "whoWeAre": {
+        "title": "Qui nous sommes",
+        "p1": "Ekose-Rx est une entreprise de technologie de la santé numérique qui comble le fossé entre les patients, les prestataires de soins et les systèmes de santé à travers l'Afrique.",
+        "p2": "Nous croyons que des soins de santé de qualité ne devraient pas dépendre du lieu, du revenu ou de l'accès à l'infrastructure. Grâce à notre écosystème sécurisé de téléconsultation, de prescription électronique et d'API, nous connectons les patients à des médecins, pharmacies, services d'urgence et laboratoires vérifiés, créant une expérience de soins de santé unifiée, abordable et basée sur les données."
+      },
+      "mission": {
+        "title": "Notre Mission",
+        "p1": "En simplifiant le processus de recherche et d'accès aux soins, ekose vise à améliorer l'expérience des patients et des professionnels de santé, en améliorant l'accès à des soins de qualité et en rationalisant l'ensemble du processus de soins."
+      },
+      "vision": {
+        "title": "Notre Vision",
+        "p1": "Nous envisageons un écosystème de santé où des soins fluides, efficaces et centrés sur le patient sont la norme, alimentés par une technologie intelligente et des informations basées sur les données."
+      },
+      "coreValues": {
+        "title": "Nos Valeurs Fondamentales",
+        "value1": {
+          "title": "Des soins sans compromis",
+          "description": "Chaque produit et service est conçu autour des besoins réels de la santé humaine."
+        },
+        "value2": {
+          "title": "La confiance par la technologie",
+          "description": "Des systèmes sécurisés, conformes et transparents garantissent la protection et la fiabilité des données."
+        },
+        "value3": {
+          "title": "La communauté d'abord",
+          "description": "Nous construisons pour les réalités locales - des kiosques ruraux aux hôpitaux connectés."
+        },
+        "value4": {
+          "title": "L'innovation avec un but",
+          "description": "Chaque fonctionnalité que nous concevons résout un problème clair et mesurable dans l'accès aux soins de santé."
+        }
+      },
+      "teamStory": {
+        "title": "L'histoire de l'équipe Ekose-Rx",
+        "p1": "Ekose-Rx est né d'une frustration partagée par un petit groupe de professionnels de la santé, de gestionnaires d'entreprise, de pharmaciens et de technologues qui avaient constaté de visu les obstacles à l'accès aux soins en Afrique.",
+        "p2": "En 2022, nos fondateurs ont commencé par développer un système de commande de pharmacie, conçu pour simplifier la façon dont les patients accédaient aux médicaments prescrits. Cependant, à mesure que la réglementation se resserrait et que l'équipe s'engageait avec davantage de prestataires de soins, nous avons réalisé que le vrai problème était bien plus profond, un écosystème de santé déconnecté. À la mi-2024, nous avons pivoté pour créer Ekose-Rx, une plateforme de santé modulaire et interopérable qui relie les soins de santé numériques et physiques grâce à des téléconsultations, des prescriptions électroniques et des API d'échange de données sécurisées."
+      },
+      "difference": {
+        "title": "Notre différence",
+        "p1": "Contrairement aux plateformes de télésanté générales, Ekose-Rx combine les soins numériques, l'interopérabilité des données et l'infrastructure communautaire pour atteindre les patients au-delà des smartphones et des limites de la ville. Nous n'offrons pas seulement des consultations, nous construisons un écosystème qui unit les acteurs de la santé, simplifie l'échange de données et permet une transformation durable du système."
+      },
+      "teamMission": {
+        "title": "La mission de notre équipe",
+        "p1": "Notre équipe combine l'expertise clinique, l'expertise commerciale et l'innovation technologique :",
+        "listItem1": "Les professionnels de la santé veillent à ce que la prestation de soins de la plateforme réponde aux normes cliniques et aux besoins des utilisateurs.",
+        "listItem2": "Les ingénieurs et les architectes de données conçoivent des systèmes sécurisés, évolutifs et conformes aux réglementations régionales.",
+        "listItem3": "Les spécialistes des affaires et des partenariats se concentrent sur la durabilité grâce à des collaborations avec des cliniques, des assureurs et des programmes gouvernementaux.",
+        "listItem4": "Le conseil consultatif favorise l'adoption dans les zones mal desservies, garantissant l'inclusivité et l'équilibre entre les sexes.",
+        "placeholder": "Ici, insérez ce qui suit, appelez-moi pour que je vous donne les informations.",
+        "conclusion": "Ensemble, nous partageons une mission : rendre les soins de santé accessibles, connectés et centrés sur le patient à travers l'Afrique."
+      }
+    }
+  },
+  "teleconsultation": {
+    "badge": "Consultation en ligne 24/7",
+    "hero": {
+      "titreHero": "Consultez un médecin en ligne,  n'importe où, n'importe quand",
+      "paraph": "Plus besoin de vous déplacer pour consulter un médecin.  Avec notre service de téléconsultation, accédez à  des conseils médicaux fiables et des soins personnalisés  depuis le confort de votre domicile, à tout moment.",
+      "telecharger": "cliquez ci dessous pour télécharger ",
+      "cta": "Commencer ma téléconsultation"
+    },
+    "securite": {
+      "titre": "Sécurité & Confidentialité",
+      "texte": "Vos données et vos échanges sont protégés par des protocoles de sécurité avancés et respectent la confidentialité médicale.",
+      "protection": "Protection des données",
+      "protectionTexte": "Toutes les informations sont chiffrées et stockées de façon sécurisée.",
+      "confidentialite": "Confidentialité médicale",
+      "confidentialiteTexte": "Seuls vous et le professionnel de santé avez accès à vos échanges."
+    },
+    "temoignages": {
+      "titre": "Ils nous font confiance",
+      "texte1": "Service rapide, efficace et sécurisé ! J'ai pu consulter un médecin sans me déplacer.",
+      "nom1": "Fatima, 32 ans",
+      "texte2": "La confidentialité est respectée, je me sens en sécurité pour mes échanges médicaux.",
+      "nom2": "Dr. Martin, Médecin généraliste",
+      "texte3": "Plateforme intuitive, prise de rendez-vous simple et suivi personnalisé.",
+      "nom3": "Julie, 27 ans"
+    },
+    "faq": {
+      "titre": "Questions fréquentes",
+      "question1": "Comment se déroule une téléconsultation ?",
+      "reponse1": "Vous prenez rendez-vous, vous échangez en toute sécurité avec le professionnel, puis recevez votre ordonnance si besoin.",
+      "question2": "Mes données sont-elles protégées ?",
+      "reponse2": "Oui, toutes vos informations sont chiffrées et strictement confidentielles.",
+      "question3": "Puis-je obtenir une ordonnance ?",
+      "reponse3": "Oui, le médecin peut vous délivrer une ordonnance électronique après la consultation."
+    },
+    "section2": {
+      "comment": "Comment ça marche ?",
+      "telecharger": "Télécharger l'application",
+      "inscrivez": "Inscrivez-vous ou connectez-vous",
+      "plani": "Choisissez un médecin ou une spécialité",
+      "choisissez": "Planifiez votre consultation",
+      "discutez": "Discutez avec votre médecin",
+      "recevez": "Recevez vos prescriptions"
+    },
+    "Cards": {
+      "LesAvantages": "Les Avantages De La Téléconsultation",
+      "Accessibilite": "Accessibilité Simplifiée",
+      "AccessibiliteTexte": "Nous plaçons les besoins de nos utilisateurs au cœur de notre démarche.   ",
+      "Gain": "Gain de Temps",
+      "GainTexte": "Plus besoin d'attendre des heures en salle d'attente. Prenez un rendez-vous à l'heure qui vous convient.",
+      "Suivi": "Suivi Personnalisé",
+      "SuiviTexte": "Bénéficiez d'un suivi médical adapté à vos besoins et à votre état de santé.",
+      "Reduction": "Réduction des Délais",
+      "ReductionTexte": "Obtenez un avis médical rapidement sans les délais d'attente habituels."
+    }
+  },
+  "login": {
+    "signIn": "Connexion",
+    "title": "Connexion à votre compte",
+    "backToHome": "Retour à l'accueil",
+    "emailLabel": "Adresse email",
+    "emailPlaceholder": "votre@email.com",
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "••••••••",
+    "submit": "Se connecter",
+    "loading": "Connexion...",
+    "noAccount": "Pas encore de compte?",
+    "register": "S'inscrire",
+    "redirectInfo": "Vous serez redirigé vers l'application Ekose RX",
+    "error": "Erreur lors de la connexion"
+  },
+  "register": {
+    "title": "S'inscrire",
+    "backToHome": "Retour à l'accueil",
+    "fullName": "Nom complet",
+    "fullNamePlaceholder": "Votre nom complet",
+    "email": "Adresse email",
+    "emailPlaceholder": "votre@email.com",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "••••••••",
+    "role": "Je suis un",
+    "patient": "Patient",
+    "doctor": "Médecin",
+    "region": "Région",
+    "regionPlaceholder": "Votre région",
+    "city": "Ville",
+    "cityPlaceholder": "Votre ville",
+    "residence": "Lieu de résidence",
+    "residencePlaceholder": "Adresse complète",
+    "phoneNumber": "Numéro de téléphone",
+    "phoneNumberPlaceholder": "+237 6 XX XX XX XX",
+    "medicalInfo": "Informations médicales",
+    "specialty": "Spécialité",
+    "specialtyPlaceholder": "Ex: Médecine générale, Cardiologie...",
+    "licenseNumber": "Numéro de licence médicale",
+    "licenseNumberPlaceholder": "Numéro CNOM ou équivalent",
+    "submit": "S'inscrire",
+    "submitting": "Inscription...",
+    "alreadyAccount": "Déjà un compte?",
+    "loginLink": "Se connecter",
+    "redirectNotice": "Vous serez redirigé vers l'application Ekose RX"
+  },
+  "download": {
+    "button": "Télécharger l'application",
+    "cta": "Cliquez ici pour télécharger Ekose RX et simplifiez votre accès aux soins."
+  },
+  "joinCommunity": {
+    "title": "Rejoignez notre communauté",
+    "description": "Partagez vos expériences et connectez-vous avec d'autres utilisateurs pour améliorer votre santé.",
+    "button": "Rejoindre maintenant",
+    "learnMore": "En savoir plus"
+  },
+  "plansTarifs": {
+    "title": "Plans et tarifs",
+    "description": "Choisissez le plan qui correspond le mieux à vos besoins et commencez dès aujourd'hui.",
+    "currency": "€",
+    "subscription": "Abonnement annuel",
+    "subscribe": "Souscrire maintenant",
+    "payment": "Moyens de paiement acceptés : Visa, Mastercard, Mobile Money",
+    "plans": {
+      "freemium": {
+        "name": "FREEMIUM",
+        "price": "0",
+        "description": "Accès aux services essentiels gratuitement.",
+        "badge": "Populaire"
+      },
+      "standard": {
+        "name": "STANDARD",
+        "price": "5",
+        "description": "Plus de fonctionnalités et de flexibilité.",
+        "badge": "Recommandé"
+      },
+      "premium": {
+        "name": "PREMIUM",
+        "price": "10",
+        "description": "Tous les services, support prioritaire et avantages exclusifs.",
+        "badge": "Meilleure valeur"
+      }
+    },
+    "features": {
+      "delivery": "Livraison de médicaments",
+      "nearby": "Services à proximité",
+      "emergency": "Appel urgences",
+      "order": "Commander des médicaments",
+      "fees": "Frais de service inclus",
+      "records": "Gestion des dossiers",
+      "exchange": "Échange de données",
+      "scheduling": "Prise de rendez-vous",
+      "support": "Support prioritaire",
+      "advantages": "Avantages exclusifs"
+    }
+  },
+  "blog": {
+    "title": "Bienvenue sur notre Blog",
+    "comingSoon": "Bientôt disponible",
+    "description": "Restez à l'écoute pour des articles passionnants et des mises à jour."
+  },
+  "consultationDetails": {
+    "title": "Détails de la consultation",
+    "symptoms": "Symptômes",
+    "notes": "Notes",
+    "typeMessage": "Écrivez un message..."
+  },
+  "consultations": {
+    "title": "Consultations",
+    "newConsultation": "Nouvelle consultation",
+    "searchPlaceholder": "Rechercher une consultation...",
+    "allTypes": "Tous les types",
+    "teleconsultation": "Téléconsultation",
+    "physical": "Présentiel",
+    "patient": "Patient",
+    "type": "Type",
+    "dateTime": "Date & Heure",
+    "symptoms": "Symptômes",
+    "status": "Statut",
+    "actions": "Actions"
+  },
+  "loading": "Chargement..."
+}
